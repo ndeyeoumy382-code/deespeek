@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Produits - Thème Clair/Foncé</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Galerie de Produits</h1>
+            <div class="theme-toggle">
+                <span class="toggle-label">Thème Sombre</span>
+                <div class="toggle-switch" id="themeToggle">
+                    <div class="toggle-circle"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="products-grid">
+                <!-- Carte Produit 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">Nouveau</div>
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Appareil Photo Professionnel">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Appareil Photo Pro</h3>
+                        <p class="product-description">Capteur haute résolution, stabilisation d'image avancée et objectif interchangeable pour des photos et vidéos de qualité professionnelle.</p>
+                        <div class="product-price">€1,299</div>
+                        <ul class="product-features">
+                            <li>Capteur 24MP full frame</li>
+                            <li>Stabilisation 5 axes</li>
+                            <li>Enregistrement vidéo 4K</li>
+                            <li>Autonomie de 800 photos</li>
+                        </ul>
+                        <button class="product-button">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <!-- Carte Produit 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">Promotion</div>
+                        <img src="https://images.unsplash.com/photo-1600003263720-95b45a4035d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Casque Audio Sans Fil">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Casque Audio Premium</h3>
+                        <p class="product-description">Réduction de bruit active, qualité audio exceptionnelle et confort optimal pour des heures d'écoute sans fatigue.</p>
+                        <div class="product-price">€249 <span style="text-decoration: line-through; font-size: 1.2rem; color: var(--text-color); opacity: 0.6;">€299</span></div>
+                        <ul class="product-features">
+                            <li>Réduction de bruit active</li>
+                            <li>Autonomie 30 heures</li>
+                            <li>Contrôle tactile</li>
+                            <li>Micro intégré haute qualité</li>
+                        </ul>
+                        <button class="product-button">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <!-- Carte Produit 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">Populaire</div>
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1364&q=80" alt="Montre Connectée">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Montre Connectée Sport</h3>
+                        <p class="product-description">Suivi d'activité complet, monitoring cardiaque et notifications intelligentes pour un style de vie connecté et actif.</p>
+                        <div class="product-price">€199</div>
+                        <ul class="product-features">
+                            <li>Écran AMOLED toujours allumé</li>
+                            <li>Résistance à l'eau 5ATM</li>
+                            <li>Suivi du sommeil et du stress</li>
+                            <li>GPS intégré</li>
+                        </ul>
+                        <button class="product-button">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Galerie de produits interactive avec thème clair/sombre et animations. Développé avec HTML, CSS et JavaScript.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
